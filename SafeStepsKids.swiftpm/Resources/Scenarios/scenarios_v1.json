@@ -1,0 +1,434 @@
+[
+  {
+    "id": "school-lockdown-drill",
+    "module": "schoolDrills",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "School Safety Practice: Quiet Drill",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Your teacher says, 'This is a safety drill. Stay with me.' What do you do first?",
+        "choices": [
+          { "id": "a", "title": "Stay with class and listen", "icon": "person.3.fill" },
+          { "id": "b", "title": "Run to another room", "icon": "figure.run" },
+          { "id": "c", "title": "Start talking loudly", "icon": "bubble.left.and.bubble.right.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "In drills, stay with your teacher and class.",
+        "successReason": "Great. Listening helps everyone stay calm together."
+      },
+      {
+        "id": "s2",
+        "prompt": "You want to ask a question. What is best during the drill?",
+        "choices": [
+          { "id": "a", "title": "Use a quiet voice and wait", "icon": "speaker.wave.1.fill" },
+          { "id": "b", "title": "Yell to ask right now", "icon": "speaker.wave.3.fill" },
+          { "id": "c", "title": "Leave the group", "icon": "arrow.right.square" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Quiet and patient is safest in drills.",
+        "successReason": "Nice job. Quiet voices help the class follow directions."
+      }
+    ],
+    "practicePhrase": "I will follow my teacher.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "school"
+  },
+  {
+    "id": "school-shelter-in-place",
+    "module": "schoolDrills",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "School Safety Practice: Stay Inside",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "An adult says, 'Shelter in place.' What should you do?",
+        "choices": [
+          { "id": "a", "title": "Stay in the room and listen", "icon": "house.fill" },
+          { "id": "b", "title": "Go outside quickly", "icon": "sun.max.fill" },
+          { "id": "c", "title": "Hide away from your class", "icon": "eye.slash.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Stay inside and follow adult directions.",
+        "successReason": "Correct. Staying in place keeps everyone together."
+      },
+      {
+        "id": "s2",
+        "prompt": "Your friend wants to switch rooms. What is best?",
+        "choices": [
+          { "id": "a", "title": "Ask the teacher first", "icon": "person.crop.circle.badge.questionmark" },
+          { "id": "b", "title": "Follow friend without asking", "icon": "arrow.right.circle.fill" },
+          { "id": "c", "title": "Text someone secretly", "icon": "message.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Always ask the adult in charge.",
+        "successReason": "Great thinking. Adults guide safe moves during practice."
+      }
+    ],
+    "practicePhrase": "I stay with my class and ask first.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "school"
+  },
+  {
+    "id": "school-hallway-adult",
+    "module": "schoolDrills",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "School Safety Practice: Find the Adult",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "You are in the hallway during a drill reminder. What is best?",
+        "choices": [
+          { "id": "a", "title": "Go to nearest teacher", "icon": "person.fill.checkmark" },
+          { "id": "b", "title": "Keep walking alone", "icon": "figure.walk" },
+          { "id": "c", "title": "Hide in a random spot", "icon": "questionmark.square.dashed" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Find the closest trusted adult.",
+        "successReason": "Yes. Trusted adults help you get to the right place."
+      },
+      {
+        "id": "s2",
+        "prompt": "The teacher gives directions. What should you do?",
+        "choices": [
+          { "id": "a", "title": "Follow directions right away", "icon": "checkmark.circle.fill" },
+          { "id": "b", "title": "Wait and decide later", "icon": "clock.fill" },
+          { "id": "c", "title": "Do the opposite", "icon": "xmark.circle.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Quick listening keeps practice smooth.",
+        "successReason": "Correct. Following directions helps everyone."
+      }
+    ],
+    "practicePhrase": "I find a trusted adult and listen.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "school"
+  },
+  {
+    "id": "weather-tornado-safe-place",
+    "module": "weatherDrills",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Weather Drill: Tornado Safe Spot",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "A tornado drill starts. Where is the safer place?",
+        "choices": [
+          { "id": "a", "title": "Lowest interior room away from windows", "icon": "building.2.crop.circle" },
+          { "id": "b", "title": "Big room with windows", "icon": "rectangle.split.3x1.fill" },
+          { "id": "c", "title": "Near glass doors", "icon": "door.left.hand.open" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Interior, lowest level, away from windows.",
+        "successReason": "Great choice. That is the safer drill spot."
+      },
+      {
+        "id": "s2",
+        "prompt": "Once there, what should you do?",
+        "choices": [
+          { "id": "a", "title": "Stay low and follow adult directions", "icon": "figure.seated.side" },
+          { "id": "b", "title": "Run around the hallway", "icon": "figure.run.circle" },
+          { "id": "c", "title": "Stand by windows", "icon": "window.vertical.closed" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Stay calm, low, and with adults.",
+        "successReason": "Nice. Calm positions help during tornado drills."
+      }
+    ],
+    "practicePhrase": "I go to our safe tornado spot.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "shelter"
+  },
+  {
+    "id": "weather-earthquake-drop-cover-hold",
+    "module": "weatherDrills",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Weather Drill: Earthquake Practice",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "What are the three earthquake drill actions?",
+        "choices": [
+          { "id": "a", "title": "Drop, Cover, Hold On", "icon": "shield.lefthalf.filled" },
+          { "id": "b", "title": "Run, Jump, Spin", "icon": "figure.wave" },
+          { "id": "c", "title": "Stand still by windows", "icon": "window.horizontal.closed" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Remember: Drop, Cover, Hold On.",
+        "successReason": "Perfect. You remembered all three steps."
+      },
+      {
+        "id": "s2",
+        "prompt": "During the drill, when do you stop?",
+        "choices": [
+          { "id": "a", "title": "When adults say the drill is over", "icon": "person.fill.badge.plus" },
+          { "id": "b", "title": "As soon as you feel bored", "icon": "hourglass" },
+          { "id": "c", "title": "When friends stand up", "icon": "person.2" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Wait for adult instructions.",
+        "successReason": "Great. You wait for trusted adults to guide you."
+      }
+    ],
+    "practicePhrase": "Drop, Cover, Hold On.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "earthquake"
+  },
+  {
+    "id": "weather-after-drill-with-adult",
+    "module": "weatherDrills",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Weather Drill: After the Practice",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "After a weather drill, what should you do first?",
+        "choices": [
+          { "id": "a", "title": "Stay with class or trusted adult", "icon": "person.3.sequence.fill" },
+          { "id": "b", "title": "Wander to find friends", "icon": "person.crop.circle.dashed" },
+          { "id": "c", "title": "Leave school area", "icon": "figure.walk.departure" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Stay with trusted adults after drills.",
+        "successReason": "Yes. Staying together keeps things calm and clear."
+      },
+      {
+        "id": "s2",
+        "prompt": "You feel worried. What is a good next step?",
+        "choices": [
+          { "id": "a", "title": "Tell a trusted adult how you feel", "icon": "heart.text.square.fill" },
+          { "id": "b", "title": "Keep worry secret", "icon": "lock.fill" },
+          { "id": "c", "title": "Post scary rumors", "icon": "megaphone.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Trusted adults can help you feel calmer.",
+        "successReason": "Great choice. Asking for help is strong and smart."
+      }
+    ],
+    "practicePhrase": "I stay with trusted adults after drills.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "shelter"
+  },
+  {
+    "id": "tricky-ride-offer",
+    "module": "trickyPeople",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Tricky Situation: Ride Offer",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Someone says, 'I can drive you home.' What is the best response?",
+        "choices": [
+          { "id": "a", "title": "I need to ask my grown-up first", "icon": "person.crop.circle.badge.questionmark" },
+          { "id": "b", "title": "Get in quickly", "icon": "car.fill" },
+          { "id": "c", "title": "Ignore and walk away alone", "icon": "figure.walk" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Always check with the adult in charge first.",
+        "successReason": "Excellent. Asking first is a strong safety habit."
+      },
+      {
+        "id": "s2",
+        "prompt": "What should you do next?",
+        "choices": [
+          { "id": "a", "title": "Go to a safe adult nearby", "icon": "person.fill.checkmark" },
+          { "id": "b", "title": "Keep talking with the person", "icon": "bubble.left.fill" },
+          { "id": "c", "title": "Follow them to their car", "icon": "car.rear.and.tire.marks" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Move toward trusted adults and public spaces.",
+        "successReason": "Great job. Safe adults help right away."
+      }
+    ],
+    "practicePhrase": "I need to ask my grown-up first.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "car"
+  },
+  {
+    "id": "tricky-help-trick",
+    "module": "trickyPeople",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Tricky Situation: Help Trick",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "An unknown adult says, 'Help me find my pet.' What is best?",
+        "choices": [
+          { "id": "a", "title": "Say no and go to trusted adult", "icon": "hand.raised.fill" },
+          { "id": "b", "title": "Go with them to help", "icon": "pawprint.fill" },
+          { "id": "c", "title": "Stay and listen to details", "icon": "ear.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Kids should ask trusted adults, not go with unknown people.",
+        "successReason": "Correct. You protected yourself and asked for help safely."
+      },
+      {
+        "id": "s2",
+        "prompt": "What phrase can you use?",
+        "choices": [
+          { "id": "a", "title": "I have to check with my grown-up", "icon": "checkmark.message.fill" },
+          { "id": "b", "title": "Maybe later", "icon": "questionmark.bubble.fill" },
+          { "id": "c", "title": "Okay, just for a minute", "icon": "clock.arrow.2.circlepath" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Use a clear boundary phrase.",
+        "successReason": "Awesome. Clear words help keep you safe."
+      }
+    ],
+    "practicePhrase": "I have to check with my grown-up.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "car"
+  },
+  {
+    "id": "tricky-code-word-check",
+    "module": "trickyPeople",
+    "ageBands": ["eightToTen", "elevenToTwelve"],
+    "title": "Tricky Situation: Family Code Word",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "Someone says, 'Your parent sent me.' What should you ask?",
+        "choices": [
+          { "id": "a", "title": "What is our family code word?", "icon": "key.fill" },
+          { "id": "b", "title": "Can I trust you?", "icon": "questionmark.circle" },
+          { "id": "c", "title": "Where do you live?", "icon": "map.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Use the family plan your grown-up taught you.",
+        "successReason": "Great. Family code plans can help verify safely."
+      },
+      {
+        "id": "s2",
+        "prompt": "They don't know the code word. What now?",
+        "choices": [
+          { "id": "a", "title": "Move to trusted adult and call home", "icon": "phone.fill" },
+          { "id": "b", "title": "Go anyway", "icon": "arrow.right.square.fill" },
+          { "id": "c", "title": "Keep it secret", "icon": "eye.slash" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "No code word means check with trusted adults.",
+        "successReason": "Excellent. You used your family safety plan."
+      }
+    ],
+    "practicePhrase": "I check the family plan before I go.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "codeword"
+  },
+  {
+    "id": "lost-find-safe-helper",
+    "module": "lostInPublic",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Lost in Public: Safe Helper",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "You cannot find your grown-up in a store. Who is a safer helper?",
+        "choices": [
+          { "id": "a", "title": "Store worker with name tag", "icon": "person.crop.square.filled.and.at.rectangle" },
+          { "id": "b", "title": "Random person leaving fast", "icon": "figure.walk.motion" },
+          { "id": "c", "title": "Someone calling you outside", "icon": "arrowshape.right.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Choose visible helpers like workers or police officers.",
+        "successReason": "Great. Name-tag workers are strong safe-helper choices."
+      },
+      {
+        "id": "s2",
+        "prompt": "What should you say?",
+        "choices": [
+          { "id": "a", "title": "I'm lost. Please help me find my grown-up", "icon": "person.fill.questionmark" },
+          { "id": "b", "title": "Never mind", "icon": "xmark" },
+          { "id": "c", "title": "I will leave the store", "icon": "door.left.hand.open" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Use clear words and stay visible.",
+        "successReason": "Excellent. Clear words help trusted adults help quickly."
+      }
+    ],
+    "practicePhrase": "I can ask a safe helper for help.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "store"
+  },
+  {
+    "id": "lost-stay-visible",
+    "module": "lostInPublic",
+    "ageBands": ["fiveToSeven", "eightToTen", "elevenToTwelve"],
+    "title": "Lost in Public: Stay Visible",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "If you are separated, what is a good first action?",
+        "choices": [
+          { "id": "a", "title": "Stay where you are and look for safe helper", "icon": "mappin.and.ellipse" },
+          { "id": "b", "title": "Run outside", "icon": "figure.run" },
+          { "id": "c", "title": "Hide behind shelves", "icon": "shippingbox.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Staying visible helps trusted adults find you.",
+        "successReason": "Great choice. Visible places are safer when lost."
+      },
+      {
+        "id": "s2",
+        "prompt": "What should you avoid?",
+        "choices": [
+          { "id": "a", "title": "Going to parking lot alone", "icon": "car.circle" },
+          { "id": "b", "title": "Talking to worker", "icon": "person.badge.key" },
+          { "id": "c", "title": "Asking front desk for help", "icon": "building.columns.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Avoid leaving safe public spots alone.",
+        "successReason": "Correct. Stay in visible public areas with helpers."
+      }
+    ],
+    "practicePhrase": "I stay visible and ask for help.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "store"
+  },
+  {
+    "id": "lost-share-info",
+    "module": "lostInPublic",
+    "ageBands": ["eightToTen", "elevenToTwelve"],
+    "title": "Lost in Public: Share Helpful Info",
+    "toneTag": "calm",
+    "steps": [
+      {
+        "id": "s1",
+        "prompt": "A safe helper asks your name. What is best?",
+        "choices": [
+          { "id": "a", "title": "Share first name and say you're lost", "icon": "person.text.rectangle" },
+          { "id": "b", "title": "Say nothing and leave", "icon": "slash.circle" },
+          { "id": "c", "title": "Make up a story", "icon": "pencil.and.outline" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Helpful info lets trusted adults support you.",
+        "successReason": "Nice. Clear, simple info helps quickly."
+      },
+      {
+        "id": "s2",
+        "prompt": "What is next after asking for help?",
+        "choices": [
+          { "id": "a", "title": "Stay with safe helper in visible place", "icon": "person.2.fill" },
+          { "id": "b", "title": "Follow unknown person outside", "icon": "arrowshape.zigzag.right" },
+          { "id": "c", "title": "Go search alone", "icon": "binoculars.fill" }
+        ],
+        "correctChoiceID": "a",
+        "hint": "Stay visible and with trusted helpers.",
+        "successReason": "Great choice. Staying together is safer."
+      }
+    ],
+    "practicePhrase": "I can share helpful info with a safe helper.",
+    "closureText": "Nice work. You are safe right now.",
+    "illustrationKey": "store"
+  }
+]

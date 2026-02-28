@@ -1,0 +1,10 @@
+.DS_Store
+*.zip
+
+# Swift / Xcode / Playgrounds user state
+.swiftpm/playgrounds/workspace.xcworkspace/
+.swiftpm/playgrounds/UserData/
+
+# Build artifacts
+.build/
+DerivedData/
