@@ -8,3 +8,6 @@
 # Build artifacts
 .build/
 DerivedData/
+
+# Private submission drafts
+SafeStepsKids.swiftpm/SubmissionDocs/
